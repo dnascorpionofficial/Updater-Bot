@@ -7,6 +7,10 @@ A Telegram bot that watches GitHub projects for new releases and new builds, pic
 [Tracked Repos list](tracked_repos.md)
 ---
 
+### v114 — Nov 29, 2026
+- Fixed the bot sending the wrong CPU build. When a project publishes several builds (arm64, armv7, riscv64, x86_64), the bot now prefers the arm64 one. Before, it could pick riscv64 instead, as happened with Magic Mount rs 4.2.0.
+- riscv, x86, i686 and mips builds are now ranked last. Names like `universal`, `stable` or `release` still win over a plain arm64 build, as before.
+
 ### v113 — Nov 23, 2026
 - Posts now show who owns the project. A new line, `👤 Author/Org :`, shows the owner or organization name (for example `dnascorpionofficial`) just above the Bug report line.
 - Removed the empty line that used to sit between Changelogs and Bug report, so the post is a little tighter.

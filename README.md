@@ -7,6 +7,11 @@ A Telegram bot that watches GitHub projects for new releases and new builds, pic
 [Tracked Repos list](tracked_repos.md)
 ---
 
+### v115 — Dec 5, 2026
+- Renamed projects are now fixed automatically. When a project changes its name or owner on GitHub, the bot notices on the next check, updates its saved path, README link and bug report link, and the post made in that same check already uses the new name.
+- If a CI run's best file has no usable module or APK inside, the bot now tries up to two more files from the same run instead of giving up.
+- Files whose name starts with `stage-` are now ignored, since they are intermediate build files.
+
 ### v114 — Nov 29, 2026
 - Fixed the bot sending the wrong CPU build. When a project publishes several builds (arm64, armv7, riscv64, x86_64), the bot now prefers the arm64 one. Before, it could pick riscv64 instead, as happened with Magic Mount rs 4.2.0.
 - riscv, x86, i686 and mips builds are now ranked last. Names like `universal`, `stable` or `release` still win over a plain arm64 build, as before.

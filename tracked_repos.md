@@ -53,7 +53,7 @@ Total repositories: **69**
 | 47 | ReLSPosed | [ThePedroo](https://github.com/ThePedroo) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/ThePedroo/ReLSPosed) |
 | 48 | ReZygisk | [PerformanC](https://github.com/PerformanC) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/PerformanC/ReZygisk) |
 | 49 | STingerLab-SN | [dnascorpionofficial](https://github.com/dnascorpionofficial) | ✅ | ❌ | APK | [Repo Link](https://github.com/dnascorpionofficial/STingerLab-SN) |
-| 50 | SukiSU Nova / Ultra | [SukiSU‑Nova](https://github.com/SukiSU-Nova) | ✅ | ✅ | APK | [Repo Link](https://github.com/SukiSU-Nova/SukiSU-Nova) |
+| 50 | SukiSU Nova | [SukiSU‑Nova](https://github.com/SukiSU-Nova) | ✅ | ✅ | APK | [Repo Link](https://github.com/SukiSU-Nova/SukiSU-Nova) |
 | 51 | SuSFS Module | [sidex15](https://github.com/sidex15) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/sidex15/susfs4ksu-module) |
 | 52 | susfs4ksu for lkm | [inforcqb](https://github.com/inforcqb) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/inforcqb/susfs4ksu-for-lkm) |
 | 53 | TEE Simulator | [JingMatrix](https://github.com/JingMatrix) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/JingMatrix/TEESimulator) |

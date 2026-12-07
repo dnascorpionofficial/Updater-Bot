@@ -11,7 +11,7 @@ Total repositories: **70**
 | 5 | BetterKnownInstalled | [Pixel‑Props](https://github.com/Pixel-Props) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Pixel-Props/BetterKnownInstalled) |
 | 6 | Bindhost Adblocker | [bindhosts](https://github.com/bindhosts) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/bindhosts/bindhosts) |
 | 7 | BRENE SuSFS Module | [rrr333nnn333](https://github.com/rrr333nnn333) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/rrr333nnn333/BRENE) |
-| 8 | Cofflon | [LyraVoid](https://github.com/LyraVoid) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/LyraVoid/Cofflon) |
+| 8 | Cofflon LSPosed | [LyraVoid](https://github.com/LyraVoid) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/LyraVoid/Cofflon) |
 | 9 | COPG | [AlirezaParsi](https://github.com/AlirezaParsi) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/AlirezaParsi/COPG) |
 | 10 | Core Patch N Xposed | [Xposed‑Modules‑Repo](https://github.com/Xposed-Modules-Repo) | ✅ | ❌ | APK | [Repo Link](https://github.com/Xposed-Modules-Repo/org.lsposed.corepatch) |
 | 11 | CustomMyKeymint | [ITxiao6666](https://github.com/ITxiao6666) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/ITxiao6666/CustomMyKeymint) |

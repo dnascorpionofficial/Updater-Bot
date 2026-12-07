@@ -1,6 +1,7 @@
 # Repos added in the bot
 
-Total repositories: **70**
+- Total repositories: **70**
+- Total files tracking: **101**
 
 | # | Repo | Author /<br>Organization | GitHub<br>Release | GitHub<br>Action (CI) | Type | Link |
 | --- | ------ | ------ | :-------: | :--: | ------ | ------ |

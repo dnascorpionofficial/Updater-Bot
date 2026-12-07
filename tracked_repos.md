@@ -6,7 +6,7 @@ Total repositories: **69**
 | --- | ------ | ------ | :-------: | :--: | ------ | ------ |
 | 1 | APatch | [bmax121](https://github.com/bmax121) | ✅ | ✅ | APK | [Repo Link](https://github.com/bmax121/APatch) |
 | 2 | Aster | [LyraVoid](https://github.com/LyraVoid) | ✅ | ✅ | APK | [Repo Link](https://github.com/LyraVoid/Aster) |
-| 3 | BakaSU / ReSukiSU | [Baka‑SU](https://github.com/Baka-SU) | ❌ | ✅ | APK | [Repo Link](https://github.com/Baka-SU/BakaSU) |
+| 3 | BakaSU | [Baka‑SU](https://github.com/Baka-SU) | ❌ | ✅ | APK | [Repo Link](https://github.com/Baka-SU/BakaSU) |
 | 4 | Basic Call Recorder | [chenxiaolong](https://github.com/chenxiaolong) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/chenxiaolong/BCR) |
 | 5 | BetterKnownInstalled | [Pixel‑Props](https://github.com/Pixel-Props) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Pixel-Props/BetterKnownInstalled) |
 | 6 | Bindhost Adblocker | [bindhosts](https://github.com/bindhosts) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/bindhosts/bindhosts) |

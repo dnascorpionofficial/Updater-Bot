@@ -20,7 +20,7 @@ Total repositories: **69**
 | 14 | Encore Tweaks | [Rem01Gaming](https://github.com/Rem01Gaming) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Rem01Gaming/encore) |
 | 15 | FacebookAdsRemover Xposed | [Loukious](https://github.com/Loukious) | ✅ | ❌ | APK | [Repo Link](https://github.com/Loukious/FacebookAppAdsRemover) |
 | 16 | Fgetpriority | [aerath‑stuff](https://github.com/aerath-stuff) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/aerath-stuff/fgetpriority) |
-| 17 | FinaSU / FolkSU | [LyraVoid](https://github.com/LyraVoid) | ✅ | ✅ | APK | [Repo Link](https://github.com/LyraVoid/FinaSU) |
+| 17 | FinaSU | [LyraVoid](https://github.com/LyraVoid) | ✅ | ✅ | APK | [Repo Link](https://github.com/LyraVoid/FinaSU) |
 | 18 | FolkPatch | [LyraVoid](https://github.com/LyraVoid) | ✅ | ✅ | APK | [Repo Link](https://github.com/LyraVoid/FolkPatch) |
 | 19 | HMA OSS Zygisk | [frknkrc44](https://github.com/frknkrc44) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/frknkrc44/HMA-OSS) |
 | 20 | Hybrid Mount | [Hybrid‑Mount](https://github.com/Hybrid-Mount) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Hybrid-Mount/meta-hybrid_mount) |

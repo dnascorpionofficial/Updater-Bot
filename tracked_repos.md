@@ -1,7 +1,7 @@
 # Repos added in the bot
 
-- Total repositories: **70**
-- Total files tracking: **101**
+- Total repositories: **71**
+- Total files tracking: **103**
 
 | # | Repo | Author /<br>Organization | GitHub<br>Release | GitHub<br>Action (CI) | Type | Link |
 | --- | ------ | ------ | :-------: | :--: | ------ | ------ |
@@ -72,15 +72,16 @@
 | 65 | WeaveMask | [Seyud](https://github.com/Seyud) | ✅ | ❌ | APK | [Repo Link](https://github.com/Seyud/WeaveMask) |
 | 66 | WebUI X | [MMRLApp](https://github.com/MMRLApp) | ✅ | ❌ | APK | [Repo Link](https://github.com/MMRLApp/WebUI-X-Portable) |
 | 67 | Whatsapp Enhancer Xposed | [Waenhancer‑Dev](https://github.com/Waenhancer-Dev) | ✅ | ❌ | APK | [Repo Link](https://github.com/Waenhancer-Dev/WaEnhancer) |
-| 68 | ZNNext | [Rouyashiki](https://github.com/Rouyashiki) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/ZNNext) |
-| 69 | Zygisk Detach | [j‑hc](https://github.com/j-hc) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/j-hc/zygisk-detach) |
-| 70 | ZygiskNext | [LSPosed](https://github.com/LSPosed) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/LSPosed/ZygiskNext) |
+| 68 | YukiZygisk | [Rouyashiki](https://github.com/Rouyashiki) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/YukiZygisk) |
+| 69 | ZNNext | [Rouyashiki](https://github.com/Rouyashiki) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/ZNNext) |
+| 70 | Zygisk Detach | [j‑hc](https://github.com/j-hc) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/j-hc/zygisk-detach) |
+| 71 | ZygiskNext | [LSPosed](https://github.com/LSPosed) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/LSPosed/ZygiskNext) |
 
 ## Summary
 
-- GitHub Release added: **68** repos
-- GitHub Action (CI) added: **33** repos
-- Both Release + CI: **31** repos
+- GitHub Release added: **69** repos
+- GitHub Action (CI) added: **34** repos
+- Both Release + CI: **32** repos
 - Release only: **37** repos
 - CI only: **2** repos
 

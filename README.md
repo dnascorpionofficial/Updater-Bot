@@ -7,6 +7,9 @@ A Telegram bot that watches GitHub projects for new releases and new builds, pic
 [Tracked Repos list](tracked_repos.md)
 ---
 
+### v116 — Dec 17, 2026
+- Fewer duplicate posts when the bot moves to a new server or is updated. The bot now reports when it is in the middle of a check, so it is no longer replaced halfway through one.
+
 ### v115 — Dec 5, 2026
 - Renamed projects are now fixed automatically. When a project changes its name or owner on GitHub, the bot notices on the next check, updates its saved path, README link and bug report link, and the post made in that same check already uses the new name.
 - If a CI run's best file has no usable module or APK inside, the bot now tries up to two more files from the same run instead of giving up.

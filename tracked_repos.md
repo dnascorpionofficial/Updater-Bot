@@ -1,7 +1,7 @@
 # Repos added in the bot
 
 - Total repositories: **69**
-- Total files tracking: **100**
+- Total files tracking: **99**
 
 | # | Repo | Author /<br>Organization | GitHub<br>Release | GitHub<br>Action (CI) | Type | Link |
 | --- | ------ | ------ | :-------: | :--: | ------ | ------ |
@@ -50,7 +50,7 @@
 | 43 | Play Integrity Fork | [osm0sis](https://github.com/osm0sis) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/osm0sis/PlayIntegrityFork) |
 | 44 | Re Malwack Adblocker | [ZG089](https://github.com/ZG089) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/ZG089/Re-Malwack) |
 | 45 | Re TeleVIP Xposed | [Dream1Works](https://github.com/Dream1Works) | ✅ | ❌ | APK | [Repo Link](https://github.com/Dream1Works/Re-TeleVIP) |
-| 46 | ReLSPosed | [ThePedroo](https://github.com/ThePedroo) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/ThePedroo/ReLSPosed) |
+| 46 | ReLSPosed | [ThePedroo](https://github.com/ThePedroo) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/ThePedroo/ReLSPosed) |
 | 47 | ReZygisk | [PerformanC](https://github.com/PerformanC) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/PerformanC/ReZygisk) |
 | 48 | STingerLab-SN | [dnascorpionofficial](https://github.com/dnascorpionofficial) | ✅ | ❌ | APK | [Repo Link](https://github.com/dnascorpionofficial/STingerLab-SN) |
 | 49 | SukiSU Nova | [SukiSU‑Nova](https://github.com/SukiSU-Nova) | ✅ | ✅ | APK | [Repo Link](https://github.com/SukiSU-Nova/SukiSU-Nova) |
@@ -78,9 +78,9 @@
 ## Summary
 
 - GitHub Release added: **66** repos
-- GitHub Action (CI) added: **34** repos
-- Both Release + CI: **31** repos
-- Release only: **35** repos
+- GitHub Action (CI) added: **33** repos
+- Both Release + CI: **30** repos
+- Release only: **36** repos
 - CI only: **3** repos
 
 ## Legend

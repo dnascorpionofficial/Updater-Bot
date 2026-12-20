@@ -7,6 +7,9 @@ A Telegram bot that watches GitHub projects for new releases and new builds, pic
 [Tracked Repos list](tracked_repos.md)
 ---
 
+### v117 — Dec 21, 2026
+- Fix accidental deletion internal tweaks.
+
 ### v116 — Dec 17, 2026
 - Fewer duplicate posts when the bot moves to a new server or is updated. The bot now reports when it is in the middle of a check, so it is no longer replaced halfway through one.
 

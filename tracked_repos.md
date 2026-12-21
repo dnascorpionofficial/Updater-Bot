@@ -24,7 +24,7 @@
 | 17 | Fgetpriority | [aerath‑stuff](https://github.com/aerath-stuff) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/aerath-stuff/fgetpriority) |
 | 18 | FinaSU | [LyraVoid](https://github.com/LyraVoid) | ✅ | ✅ | APK | [Repo Link](https://github.com/LyraVoid/FinaSU) |
 | 19 | FolkPatch | [LyraVoid](https://github.com/LyraVoid) | ✅ | ✅ | APK | [Repo Link](https://github.com/LyraVoid/FolkPatch) |
-| 20 | HFW Xposed | [everyoneexe](https://github.com/everyoneexe) | ✅ | ❌ | APK | [Repo Link](https://github.com/everyoneexe/HFW) |
+| 20 | HFW Xposed | [evyrx](https://github.com/evyrx) | ✅ | ❌ | APK | [Repo Link](https://github.com/evyrx/HFW) |
 | 21 | HMA OSS Zygisk | [frknkrc44](https://github.com/frknkrc44) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/frknkrc44/HMA-OSS) |
 | 22 | Hybrid Mount | [Hybrid‑Mount](https://github.com/Hybrid-Mount) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Hybrid-Mount/meta-hybrid_mount) |
 | 23 | KernelSU | [tiann](https://github.com/tiann) | ✅ | ✅ | APK | [Repo Link](https://github.com/tiann/KernelSU) |

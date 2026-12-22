@@ -7,6 +7,11 @@ A Telegram bot that watches GitHub projects for new releases and new builds, pic
 [Tracked Repos list](tracked_repos.md)
 ---
 
+### v118 — Dec 22, 2026
+- Fixed new releases and builds sometimes never reaching a channel when Telegram did not confirm the upload. The bot now tries again, up to 2 more times. In rare cases this can leave a duplicate post.
+- Fixed an error with builds that are uploaded as a single file instead of a zip.
+- Improved log privacy.
+
 ### v117 — Dec 21, 2026
 - Fix accidental deletion internal tweaks.
 

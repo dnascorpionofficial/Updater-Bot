@@ -7,6 +7,10 @@ A Telegram bot that watches GitHub projects for new releases and new builds, pic
 [Tracked Repos list](tracked_repos.md)
 ---
 
+### v120 — Dec 28, 2026
+- A project that disappears from GitHub (for example a suspended account) is no longer removed after 4 failed checks. The bot keeps checking it and resumes on its own if it comes back.
+- A project is now removed only after it has been missing for 30 days.
+
 ### v119 — Dec 23, 2026
 - Fixed wrong links in Telegraph pages. Commit IDs and `#` numbers that belong to another project (for example a submodule) are now left as plain text instead of pointing into this project.
 - `PR #12` and `pull request #12` now link straight to the pull request.

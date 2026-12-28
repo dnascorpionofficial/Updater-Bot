@@ -1,7 +1,7 @@
 # Repos added in the bot
 
-- Total repositories: **72**
-- Total files tracking: **102**
+- Total repositories: **73**
+- Total files tracking: **103**
 
 | # | Repo | Author /<br>Organization | GitHub<br>Release | GitHub<br>Action (CI) | Type | Link |
 | --- | ------ | ------ | :-------: | :--: | ------ | ------ |
@@ -61,29 +61,30 @@
 | 54 | susfs4ksu for lkm | [inforcqb](https://github.com/inforcqb) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/inforcqb/susfs4ksu-for-lkm) |
 | 55 | TEE Simulator | [JingMatrix](https://github.com/JingMatrix) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/JingMatrix/TEESimulator) |
 | 56 | TeleVIP Xposed | [mustafa1dev](https://github.com/mustafa1dev) | ✅ | ❌ | APK | [Repo Link](https://github.com/mustafa1dev/TeleVip-LSPosed) |
-| 57 | Treat Wheel | [PerformanC](https://github.com/PerformanC) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/PerformanC/Treat-Wheel-Zygisk) |
-| 58 | TrickyAddon | [KOWX712](https://github.com/KOWX712) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) |
-| 59 | TrickyStore | [5ec1cff](https://github.com/5ec1cff) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/5ec1cff/TrickyStore) |
-| 60 | TrickyStore OSS | [beakthoven](https://github.com/beakthoven) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/beakthoven/TrickyStoreOSS) |
-| 61 | VD Dropbear | [VD171](https://github.com/VD171) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/VD171/VD-dropbear) |
-| 62 | VD Google | [VD171](https://github.com/VD171) | ✅ | ❌ | APK | [Repo Link](https://github.com/VD171/VD-Google) |
-| 63 | VD Infos | [VD171](https://github.com/VD171) | ✅ | ❌ | APK | [Repo Link](https://github.com/VD171/VD-Infos) |
-| 64 | VD Installer | [VD171](https://github.com/VD171) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/VD171/VD-Installer) |
-| 65 | Vector LSPosed | [JingMatrix](https://github.com/JingMatrix) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/JingMatrix/Vector) |
-| 66 | WeaveMask | [Seyud](https://github.com/Seyud) | ✅ | ❌ | APK | [Repo Link](https://github.com/Seyud/WeaveMask) |
-| 67 | WebUI X | [MMRLApp](https://github.com/MMRLApp) | ✅ | ❌ | APK | [Repo Link](https://github.com/MMRLApp/WebUI-X-Portable) |
-| 68 | Whatsapp Enhancer Xposed | [Waenhancer‑Dev](https://github.com/Waenhancer-Dev) | ✅ | ❌ | APK | [Repo Link](https://github.com/Waenhancer-Dev/WaEnhancer) |
-| 69 | YukiZygisk | [Rouyashiki](https://github.com/Rouyashiki) | ❌ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/YukiZygisk) |
-| 70 | ZNNext | [VeryBaaad](https://github.com/VeryBaaad) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/VeryBaaad/ZNNext) |
-| 71 | Zygisk Detach | [j‑hc](https://github.com/j-hc) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/j-hc/zygisk-detach) |
-| 72 | ZygiskNext | [Dr‑TSNG](https://github.com/Dr-TSNG) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Dr-TSNG/ZygiskNext) |
+| 57 | Tosya | [Rouyashiki](https://github.com/Rouyashiki) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/Tosya) |
+| 58 | Treat Wheel | [PerformanC](https://github.com/PerformanC) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/PerformanC/Treat-Wheel-Zygisk) |
+| 59 | TrickyAddon | [KOWX712](https://github.com/KOWX712) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) |
+| 60 | TrickyStore | [5ec1cff](https://github.com/5ec1cff) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/5ec1cff/TrickyStore) |
+| 61 | TrickyStore OSS | [beakthoven](https://github.com/beakthoven) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/beakthoven/TrickyStoreOSS) |
+| 62 | VD Dropbear | [VD171](https://github.com/VD171) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/VD171/VD-dropbear) |
+| 63 | VD Google | [VD171](https://github.com/VD171) | ✅ | ❌ | APK | [Repo Link](https://github.com/VD171/VD-Google) |
+| 64 | VD Infos | [VD171](https://github.com/VD171) | ✅ | ❌ | APK | [Repo Link](https://github.com/VD171/VD-Infos) |
+| 65 | VD Installer | [VD171](https://github.com/VD171) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/VD171/VD-Installer) |
+| 66 | Vector LSPosed | [JingMatrix](https://github.com/JingMatrix) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/JingMatrix/Vector) |
+| 67 | WeaveMask | [Seyud](https://github.com/Seyud) | ✅ | ❌ | APK | [Repo Link](https://github.com/Seyud/WeaveMask) |
+| 68 | WebUI X | [MMRLApp](https://github.com/MMRLApp) | ✅ | ❌ | APK | [Repo Link](https://github.com/MMRLApp/WebUI-X-Portable) |
+| 69 | Whatsapp Enhancer Xposed | [Waenhancer‑Dev](https://github.com/Waenhancer-Dev) | ✅ | ❌ | APK | [Repo Link](https://github.com/Waenhancer-Dev/WaEnhancer) |
+| 70 | YukiZygisk | [Rouyashiki](https://github.com/Rouyashiki) | ❌ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/YukiZygisk) |
+| 71 | ZNNext | [VeryBaaad](https://github.com/VeryBaaad) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/VeryBaaad/ZNNext) |
+| 72 | Zygisk Detach | [j‑hc](https://github.com/j-hc) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/j-hc/zygisk-detach) |
+| 73 | ZygiskNext | [Dr‑TSNG](https://github.com/Dr-TSNG) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Dr-TSNG/ZygiskNext) |
 
 ## Summary
 
-- GitHub Release added: **69** repos
+- GitHub Release added: **70** repos
 - GitHub Action (CI) added: **33** repos
 - Both Release + CI: **30** repos
-- Release only: **39** repos
+- Release only: **40** repos
 - CI only: **3** repos
 
 ## Legend

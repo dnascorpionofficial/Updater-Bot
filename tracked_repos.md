@@ -1,7 +1,7 @@
 # Repos added in the bot
 
-- Total repositories: **73**
-- Total files tracking: **103**
+- Total repositories: **74**
+- Total files tracking: **105**
 
 | # | Repo | Author /<br>Organization | GitHub<br>Release | GitHub<br>Action (CI) | Type | Link |
 | --- | ------ | ------ | :-------: | :--: | ------ | ------ |
@@ -74,16 +74,17 @@
 | 67 | WeaveMask | [Seyud](https://github.com/Seyud) | ✅ | ❌ | APK | [Repo Link](https://github.com/Seyud/WeaveMask) |
 | 68 | WebUI X | [MMRLApp](https://github.com/MMRLApp) | ✅ | ❌ | APK | [Repo Link](https://github.com/MMRLApp/WebUI-X-Portable) |
 | 69 | Whatsapp Enhancer Xposed | [Waenhancer‑Dev](https://github.com/Waenhancer-Dev) | ✅ | ❌ | APK | [Repo Link](https://github.com/Waenhancer-Dev/WaEnhancer) |
-| 70 | YukiZygisk | [Rouyashiki](https://github.com/Rouyashiki) | ❌ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/YukiZygisk) |
-| 71 | ZNNext | [VeryBaaad](https://github.com/VeryBaaad) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/VeryBaaad/ZNNext) |
-| 72 | Zygisk Detach | [j‑hc](https://github.com/j-hc) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/j-hc/zygisk-detach) |
-| 73 | ZygiskNext | [Dr‑TSNG](https://github.com/Dr-TSNG) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Dr-TSNG/ZygiskNext) |
+| 70 | YukiSU | [Rouyashiki](https://github.com/Rouyashiki) | ✅ | ✅ | APK | [Repo Link](https://github.com/Rouyashiki/YukiSU) |
+| 71 | YukiZygisk | [Rouyashiki](https://github.com/Rouyashiki) | ❌ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/YukiZygisk) |
+| 72 | ZNNext | [VeryBaaad](https://github.com/VeryBaaad) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/VeryBaaad/ZNNext) |
+| 73 | Zygisk Detach | [j‑hc](https://github.com/j-hc) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/j-hc/zygisk-detach) |
+| 74 | ZygiskNext | [Dr‑TSNG](https://github.com/Dr-TSNG) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Dr-TSNG/ZygiskNext) |
 
 ## Summary
 
-- GitHub Release added: **70** repos
-- GitHub Action (CI) added: **33** repos
-- Both Release + CI: **30** repos
+- GitHub Release added: **71** repos
+- GitHub Action (CI) added: **34** repos
+- Both Release + CI: **31** repos
 - Release only: **40** repos
 - CI only: **3** repos
 

@@ -9,7 +9,7 @@ A Telegram bot that watches GitHub projects for new releases and new builds, pic
 
 ### v121 — Dec 31, 2026
 - Updates and server moves no longer wait for a bot that is only pausing because GitHub is having problems.
-- The bot now waits at most 3 minutes for a running check before it is replaced.
+- The bot now waits at most 5 minutes for a running check before it is replaced.
 - Leftover copies of the bot are removed automatically before a new one starts, so two bots cannot run at once.
 
 ### v120 — Dec 28, 2026

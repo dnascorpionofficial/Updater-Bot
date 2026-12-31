@@ -7,6 +7,11 @@ A Telegram bot that watches GitHub projects for new releases and new builds, pic
 [Tracked Repos list](tracked_repos.md)
 ---
 
+### v121 — Dec 31, 2026
+- Updates and server moves no longer wait for a bot that is only pausing because GitHub is having problems.
+- The bot now waits at most 3 minutes for a running check before it is replaced.
+- Leftover copies of the bot are removed automatically before a new one starts, so two bots cannot run at once.
+
 ### v120 — Dec 28, 2026
 - A project that disappears from GitHub (for example a suspended account) is no longer removed after 4 failed checks. The bot keeps checking it and resumes on its own if it comes back.
 - A project is now removed only after it has been missing for 30 days.

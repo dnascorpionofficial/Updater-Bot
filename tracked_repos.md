@@ -1,7 +1,7 @@
 # Repos added in the bot
 
-- Total repositories: **74**
-- Total files tracking: **105**
+- Total repositories: **75**
+- Total files tracking: **106**
 
 | # | Repo | Author /<br>Organization | GitHub<br>Release | GitHub<br>Action (CI) | Type | Link |
 | --- | ------ | ------ | :-------: | :--: | ------ | ------ |
@@ -45,47 +45,48 @@
 | 38 | Neo Store | [NeoApplications](https://github.com/NeoApplications) | ✅ | ❌ | APK | [Repo Link](https://github.com/NeoApplications/Neo-Store) |
 | 39 | NeoZygisk | [JingMatrix](https://github.com/JingMatrix) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/JingMatrix/NeoZygisk) |
 | 40 | NexAlloy Revanced Xposed | [NexAlloy](https://github.com/NexAlloy) | ✅ | ❌ | APK | [Repo Link](https://github.com/NexAlloy/NexAlloy) |
-| 41 | NoMount | [maxsteeel](https://github.com/maxsteeel) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/maxsteeel/nomount) |
-| 42 | NoShot | [LyraVoid](https://github.com/LyraVoid) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/LyraVoid/NoShot) |
-| 43 | NyaZygisk | [HSSkyBoy](https://github.com/HSSkyBoy) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/HSSkyBoy/NyaZygisk) |
-| 44 | Oh My Keymint | [qwq233](https://github.com/qwq233) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/qwq233/OhMyKeymint) |
-| 45 | OnyxZygisk | [OnyxZygisk](https://github.com/OnyxZygisk) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/OnyxZygisk/OnyxZygisk) |
-| 46 | Play Integrity Fix Inject | [KOWX712](https://github.com/KOWX712) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/KOWX712/PlayIntegrityFix) |
-| 47 | Play Integrity Fork | [osm0sis](https://github.com/osm0sis) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/osm0sis/PlayIntegrityFork) |
-| 48 | Re Malwack Adblocker | [ZG089](https://github.com/ZG089) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/ZG089/Re-Malwack) |
-| 49 | Re TeleVIP Xposed | [Dream1Works](https://github.com/Dream1Works) | ✅ | ❌ | APK | [Repo Link](https://github.com/Dream1Works/Re-TeleVIP) |
-| 50 | ReZygisk | [PerformanC](https://github.com/PerformanC) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/PerformanC/ReZygisk) |
-| 51 | STingerLab-SN | [dnascorpionofficial](https://github.com/dnascorpionofficial) | ✅ | ❌ | APK | [Repo Link](https://github.com/dnascorpionofficial/STingerLab-SN) |
-| 52 | SukiSU Nova | [SukiSU‑Nova](https://github.com/SukiSU-Nova) | ✅ | ✅ | APK | [Repo Link](https://github.com/SukiSU-Nova/SukiSU-Nova) |
-| 53 | SuSFS Module | [sidex15](https://github.com/sidex15) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/sidex15/susfs4ksu-module) |
-| 54 | susfs4ksu for lkm | [inforcqb](https://github.com/inforcqb) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/inforcqb/susfs4ksu-for-lkm) |
-| 55 | TEE Simulator | [JingMatrix](https://github.com/JingMatrix) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/JingMatrix/TEESimulator) |
-| 56 | TeleVIP Xposed | [mustafa1dev](https://github.com/mustafa1dev) | ✅ | ❌ | APK | [Repo Link](https://github.com/mustafa1dev/TeleVip-LSPosed) |
-| 57 | Tosya | [Rouyashiki](https://github.com/Rouyashiki) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/Tosya) |
-| 58 | Treat Wheel | [PerformanC](https://github.com/PerformanC) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/PerformanC/Treat-Wheel-Zygisk) |
-| 59 | TrickyAddon | [KOWX712](https://github.com/KOWX712) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) |
-| 60 | TrickyStore | [5ec1cff](https://github.com/5ec1cff) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/5ec1cff/TrickyStore) |
-| 61 | TrickyStore OSS | [beakthoven](https://github.com/beakthoven) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/beakthoven/TrickyStoreOSS) |
-| 62 | VD Dropbear | [VD171](https://github.com/VD171) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/VD171/VD-dropbear) |
-| 63 | VD Google | [VD171](https://github.com/VD171) | ✅ | ❌ | APK | [Repo Link](https://github.com/VD171/VD-Google) |
-| 64 | VD Infos | [VD171](https://github.com/VD171) | ✅ | ❌ | APK | [Repo Link](https://github.com/VD171/VD-Infos) |
-| 65 | VD Installer | [VD171](https://github.com/VD171) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/VD171/VD-Installer) |
-| 66 | Vector LSPosed | [JingMatrix](https://github.com/JingMatrix) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/JingMatrix/Vector) |
-| 67 | WeaveMask | [Seyud](https://github.com/Seyud) | ✅ | ❌ | APK | [Repo Link](https://github.com/Seyud/WeaveMask) |
-| 68 | WebUI X | [MMRLApp](https://github.com/MMRLApp) | ✅ | ❌ | APK | [Repo Link](https://github.com/MMRLApp/WebUI-X-Portable) |
-| 69 | Whatsapp Enhancer Xposed | [Waenhancer‑Dev](https://github.com/Waenhancer-Dev) | ✅ | ❌ | APK | [Repo Link](https://github.com/Waenhancer-Dev/WaEnhancer) |
-| 70 | YukiSU | [Rouyashiki](https://github.com/Rouyashiki) | ✅ | ✅ | APK | [Repo Link](https://github.com/Rouyashiki/YukiSU) |
-| 71 | YukiZygisk | [Rouyashiki](https://github.com/Rouyashiki) | ❌ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/YukiZygisk) |
-| 72 | ZNNext | [VeryBaaad](https://github.com/VeryBaaad) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/VeryBaaad/ZNNext) |
-| 73 | Zygisk Detach | [j‑hc](https://github.com/j-hc) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/j-hc/zygisk-detach) |
-| 74 | ZygiskNext | [Dr‑TSNG](https://github.com/Dr-TSNG) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Dr-TSNG/ZygiskNext) |
+| 41 | NextBoard | [AlirezaParsi](https://github.com/AlirezaParsi) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/AlirezaParsi/NextBoard) |
+| 42 | NoMount | [maxsteeel](https://github.com/maxsteeel) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/maxsteeel/nomount) |
+| 43 | NoShot | [LyraVoid](https://github.com/LyraVoid) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/LyraVoid/NoShot) |
+| 44 | NyaZygisk | [HSSkyBoy](https://github.com/HSSkyBoy) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/HSSkyBoy/NyaZygisk) |
+| 45 | Oh My Keymint | [qwq233](https://github.com/qwq233) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/qwq233/OhMyKeymint) |
+| 46 | OnyxZygisk | [OnyxZygisk](https://github.com/OnyxZygisk) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/OnyxZygisk/OnyxZygisk) |
+| 47 | Play Integrity Fix Inject | [KOWX712](https://github.com/KOWX712) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/KOWX712/PlayIntegrityFix) |
+| 48 | Play Integrity Fork | [osm0sis](https://github.com/osm0sis) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/osm0sis/PlayIntegrityFork) |
+| 49 | Re Malwack Adblocker | [ZG089](https://github.com/ZG089) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/ZG089/Re-Malwack) |
+| 50 | Re TeleVIP Xposed | [Dream1Works](https://github.com/Dream1Works) | ✅ | ❌ | APK | [Repo Link](https://github.com/Dream1Works/Re-TeleVIP) |
+| 51 | ReZygisk | [PerformanC](https://github.com/PerformanC) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/PerformanC/ReZygisk) |
+| 52 | STingerLab-SN | [dnascorpionofficial](https://github.com/dnascorpionofficial) | ✅ | ❌ | APK | [Repo Link](https://github.com/dnascorpionofficial/STingerLab-SN) |
+| 53 | SukiSU Nova | [SukiSU‑Nova](https://github.com/SukiSU-Nova) | ✅ | ✅ | APK | [Repo Link](https://github.com/SukiSU-Nova/SukiSU-Nova) |
+| 54 | SuSFS Module | [sidex15](https://github.com/sidex15) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/sidex15/susfs4ksu-module) |
+| 55 | susfs4ksu for lkm | [inforcqb](https://github.com/inforcqb) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/inforcqb/susfs4ksu-for-lkm) |
+| 56 | TEE Simulator | [JingMatrix](https://github.com/JingMatrix) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/JingMatrix/TEESimulator) |
+| 57 | TeleVIP Xposed | [mustafa1dev](https://github.com/mustafa1dev) | ✅ | ❌ | APK | [Repo Link](https://github.com/mustafa1dev/TeleVip-LSPosed) |
+| 58 | Tosya | [Rouyashiki](https://github.com/Rouyashiki) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/Tosya) |
+| 59 | Treat Wheel | [PerformanC](https://github.com/PerformanC) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/PerformanC/Treat-Wheel-Zygisk) |
+| 60 | TrickyAddon | [KOWX712](https://github.com/KOWX712) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) |
+| 61 | TrickyStore | [5ec1cff](https://github.com/5ec1cff) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/5ec1cff/TrickyStore) |
+| 62 | TrickyStore OSS | [beakthoven](https://github.com/beakthoven) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/beakthoven/TrickyStoreOSS) |
+| 63 | VD Dropbear | [VD171](https://github.com/VD171) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/VD171/VD-dropbear) |
+| 64 | VD Google | [VD171](https://github.com/VD171) | ✅ | ❌ | APK | [Repo Link](https://github.com/VD171/VD-Google) |
+| 65 | VD Infos | [VD171](https://github.com/VD171) | ✅ | ❌ | APK | [Repo Link](https://github.com/VD171/VD-Infos) |
+| 66 | VD Installer | [VD171](https://github.com/VD171) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/VD171/VD-Installer) |
+| 67 | Vector LSPosed | [JingMatrix](https://github.com/JingMatrix) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/JingMatrix/Vector) |
+| 68 | WeaveMask | [Seyud](https://github.com/Seyud) | ✅ | ❌ | APK | [Repo Link](https://github.com/Seyud/WeaveMask) |
+| 69 | WebUI X | [MMRLApp](https://github.com/MMRLApp) | ✅ | ❌ | APK | [Repo Link](https://github.com/MMRLApp/WebUI-X-Portable) |
+| 70 | Whatsapp Enhancer Xposed | [Waenhancer‑Dev](https://github.com/Waenhancer-Dev) | ✅ | ❌ | APK | [Repo Link](https://github.com/Waenhancer-Dev/WaEnhancer) |
+| 71 | YukiSU | [Rouyashiki](https://github.com/Rouyashiki) | ✅ | ✅ | APK | [Repo Link](https://github.com/Rouyashiki/YukiSU) |
+| 72 | YukiZygisk | [Rouyashiki](https://github.com/Rouyashiki) | ❌ | ✅ | Module (ZIP) | [Repo Link](https://github.com/Rouyashiki/YukiZygisk) |
+| 73 | ZNNext | [VeryBaaad](https://github.com/VeryBaaad) | ✅ | ✅ | Module (ZIP) | [Repo Link](https://github.com/VeryBaaad/ZNNext) |
+| 74 | Zygisk Detach | [j‑hc](https://github.com/j-hc) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/j-hc/zygisk-detach) |
+| 75 | ZygiskNext | [Dr‑TSNG](https://github.com/Dr-TSNG) | ✅ | ❌ | Module (ZIP) | [Repo Link](https://github.com/Dr-TSNG/ZygiskNext) |
 
 ## Summary
 
-- GitHub Release added: **71** repos
+- GitHub Release added: **72** repos
 - GitHub Action (CI) added: **34** repos
 - Both Release + CI: **31** repos
-- Release only: **40** repos
+- Release only: **41** repos
 - CI only: **3** repos
 
 ## Legend

@@ -7,6 +7,11 @@ A Telegram bot that watches GitHub projects for new releases and new builds, pic
 [Tracked Repos list](tracked_repos.md)
 ---
 
+### v122 — Jan 1, 2027
+- New **Link Group Pin** menu
+- Fixed removed repo clears its leftover data properly.
+- Few internal tweaks.
+
 ### v121 — Dec 31, 2026
 - Updates and server moves no longer wait for a bot that is only pausing because GitHub is having problems.
 - The bot now waits at most 5 minutes for a running check before it is replaced.
